@@ -19,11 +19,3 @@ Unreal Engine 4 ve 5 oyunlarında paket açma, varlık inceleme/düzenleme ve SD
 - **[Dumper7.dll](https://github.com/Encryqed/Dumper-7)**
   - **Kullanım Alanı:** Çalışan UE4/UE5 oyunundan sınıf ve offset dökümü alarak SDK oluşturma.
 
-## Hızlı Komut Örnekleri
-
-```cmd
-repak.exe unpack "legacy.pak"
-repak.exe pack "ModAdi_P"
-retoc.exe to-legacy . legacy.pak
-retoc.exe to-zen ModAdi_P ModAdi_P.utoc --version UE5_6
-```
