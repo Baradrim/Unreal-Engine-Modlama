@@ -3,7 +3,6 @@
 Unreal Engine 4 ve 5 oyunlarında paket açma, varlık inceleme/düzenleme ve SDK üretimi için kullanılan temel araçların bağlantıları ve kullanım alanları.
 
 ## Araçlar ve GitHub Bağlantıları
-
 - **[Repak](https://github.com/trumank/repak)**
   - **Kullanım Alanı:** `.pak` dosyalarını açma (`unpack`) ve mod klasörlerini `.pak` olarak paketleme (`pack`).
 - **[Retoc](https://github.com/trumank/retoc)**
@@ -20,7 +19,6 @@ Unreal Engine 4 ve 5 oyunlarında paket açma, varlık inceleme/düzenleme ve SD
   - **Kullanım Alanı:** Çalışan UE4/UE5 oyunundan sınıf ve offset dökümü alarak SDK oluşturma.
 
 ### Dumper-7 ve Extreme Injector ile `.usmap` Çıkartma Adımları
--
 1. Oyunu başlatın ve ana menüye / oyun içine girin.
 2. **Extreme Injector**'ı açın, listeden çalışan oyun işlemini seçin ve **Add DLL** ile `Dumper7.dll` dosyasını ekleyin.
 3. **Inject** butonuna tıklayarak DLL'i oyuna enjekte edin ve işlemin tamamlanmasını bekleyin.
