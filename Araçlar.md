@@ -19,3 +19,13 @@ Unreal Engine 4 ve 5 oyunlarında paket açma, varlık inceleme/düzenleme ve SD
 - **[Dumper7.dll](https://github.com/Encryqed/Dumper-7)**
   - **Kullanım Alanı:** Çalışan UE4/UE5 oyunundan sınıf ve offset dökümü alarak SDK oluşturma.
 
+### Dumper-7 ve Extreme Injector ile `.usmap` Çıkartma Adımları
+-
+1. Oyunu başlatın ve ana menüye / oyun içine girin.
+2. **Extreme Injector**'ı açın, listeden çalışan oyun işlemini seçin ve **Add DLL** ile `Dumper7.dll` dosyasını ekleyin.
+3. **Inject** butonuna tıklayarak DLL'i oyuna enjekte edin ve işlemin tamamlanmasını bekleyin.
+4. Döküm tamamlandığında `.usmap` dosyası `C:\Dumper-7` klasörü altında oluşur:
+
+```text
+C:\Dumper-7\OYUNADI\Mappings\OYUNADIveOYUNVERSIYONU.usmap
+```
